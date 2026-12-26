@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T01:28:10",
+ "generado": "2026-12-26T01:20:49",
  "fecha_precios": "2026-12-24",
  "dias_atras": 7,
  "liquidacion": "2026-12-28",
@@ -25,9 +25,10 @@
    "bonos": 6,
    "metodo": "Globales en dólar cable: spread sobre el Tesoro de EE.UU. a la duration, ponderado por valor de mercado",
    "publicado": {
-    "valor": 792.0,
-    "fecha": "2026-12-23",
-    "fuente": "JP Morgan EMBI (vía ArgentinaDatos)"
+    "valor": 791.0,
+    "fecha": "2026-12-24",
+    "fuente": "JP Morgan EMBI (vía ArgentinaDatos)",
+    "diferencia_pb": 28.640019127719484
    }
   },
   "mep": {
